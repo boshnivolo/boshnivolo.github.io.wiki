@@ -1,0 +1,1 @@
+According to Dr. Carol Dweck, there are two fundamental mindsets. 
